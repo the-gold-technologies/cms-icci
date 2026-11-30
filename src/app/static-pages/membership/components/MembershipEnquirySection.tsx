@@ -6,6 +6,7 @@ import { SectionShell } from "@/components/SectionShell";
 import { HeadingFields } from "@/components/HeadingFields";
 import { InputField } from "@/components/InputField";
 import { TextAreaField } from "@/components/TextAreaField";
+import { PdfFileField } from "@/components/PdfFileField";
 import { ManagedElsewhereBanner } from "@/components/ManagedElsewhereBanner";
 import { EnquiryFormFields, normalizeFormCopy } from "@/components/EnquiryFormFields";
 import { useSectionEditor, str } from "@/lib/useSectionEditor";
@@ -19,6 +20,10 @@ const normalize = (d: any = {}) => ({
   intro: str(d.intro),
   eligibilityTitle: str(d.eligibilityTitle),
   eligibilityText: str(d.eligibilityText),
+  downloadTitle: str(d.downloadTitle),
+  downloadText: str(d.downloadText),
+  downloadLabel: str(d.downloadLabel),
+  downloadFile: str(d.downloadFile),
   ...normalizeFormCopy(d, FIELD_NAMES),
 });
 
@@ -42,7 +47,7 @@ export function MembershipEnquirySection({ initialData }: { initialData?: any })
   return (
     <SectionShell
       title="5. Membership Application & Enquiry Form (#join)"
-      description="Eligibility requirements note, application form headings, input labels, and confirmation message (also shown on Home)."
+      description="Eligibility requirements note, downloadable application form (PDF), application form headings, input labels, and confirmation message (also shown on Home)."
       isOpen={isOpen}
       onToggle={() => setIsOpen(!isOpen)}
       onSave={handleSave}
@@ -77,6 +82,33 @@ export function MembershipEnquirySection({ initialData }: { initialData?: any })
           onChange={(e) => set("eligibilityText", e.target.value)}
           rows={3}
           placeholder="e.g. Who can apply"
+        />
+      </div>
+      <div className="border-t border-gray-100 pt-5 space-y-4">
+        <InputField
+          label="Download Box Title"
+          value={c.downloadTitle}
+          onChange={(e) => set("downloadTitle", e.target.value)}
+          placeholder="e.g. Membership Application Form"
+        />
+        <TextAreaField
+          label="Download Box Text"
+          value={c.downloadText}
+          onChange={(e) => set("downloadText", e.target.value)}
+          rows={2}
+          placeholder="e.g. Prefer to apply on paper? Download the form..."
+        />
+        <InputField
+          label="Download Button Label"
+          value={c.downloadLabel}
+          onChange={(e) => set("downloadLabel", e.target.value)}
+          placeholder="e.g. Download Form (PDF)"
+        />
+        <PdfFileField
+          label="Application Form PDF"
+          value={c.downloadFile}
+          onChange={(v) => set("downloadFile", v)}
+          helperText="Leave empty to use the form bundled with the website."
         />
       </div>
       <div className="border-t border-gray-100 pt-5">

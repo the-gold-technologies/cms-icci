@@ -8,7 +8,7 @@ export function ChaptersSection({ initialData }: { initialData?: any }) {
     <ListSectionEditor
       slug="about"
       section="ChaptersSection"
-      title="6. Regional & State Chapters"
+      title="7. Regional & State Chapters"
       description="Heading, intro text, and state chapter cards (state, head, and contact info)."
       label="State Chapters"
       initialData={initialData}

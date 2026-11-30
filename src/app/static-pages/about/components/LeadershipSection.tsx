@@ -9,7 +9,7 @@ export function LeadershipSection({ initialData }: { initialData?: any }) {
     <IntroSectionEditor
       slug="about"
       section="LeadershipSection"
-      title="5. Leadership Overview (National Office Bearers)"
+      title="6. Leadership Overview (National Office Bearers)"
       description="Section heading, intro summary, and link to full leadership on the About page."
       label="Leadership"
       initialData={initialData}

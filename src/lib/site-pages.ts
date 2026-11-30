@@ -120,6 +120,7 @@ export const SITE_PAGES: SitePage[] = [
       "AboutUsSection",
       "FocusAreasSection",
       "MissionVisionSection",
+      "BrochureSection",
       "LeadershipSection",
       "ChaptersSection",
     ],

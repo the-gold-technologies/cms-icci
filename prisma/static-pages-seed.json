@@ -208,6 +208,14 @@
       "visionLead": "ICCI envisions a competitive, innovative, responsible, and globally connected Indian construction industry that contributes meaningfully to the nation’s sustainable and inclusive development.",
       "visionMore": "Our vision is to help build an industry ecosystem in which businesses, professionals, institutions, government, and communities work together to address emerging challenges and unlock new opportunities. We aspire to see Indian construction and allied enterprises equipped with the capabilities, knowledge, skills, technology, and governance practices required to compete effectively in a rapidly evolving domestic and global environment.\n\nICCI seeks to become a trusted platform for constructive industry–government engagement, enabling informed dialogue and practical policy inputs that support a transparent, progressive, and business-friendly environment. We envision stronger enterprises, particularly MSMEs, supported by access to knowledge, training, research, expertise, partnerships, and opportunities for continuous improvement.\n\nWe also see research, innovation, and knowledge exchange as essential foundations for the sector’s long-term growth. By bringing together industry leaders, researchers, professionals, policymakers, and institutions, ICCI aims to encourage evidence-based thinking and collaborative solutions to economic, technological, managerial, and policy challenges.\n\nUltimately, ICCI’s vision extends beyond industry growth. We aspire to contribute to an India where the growth of construction and related industries creates wider opportunities for livelihoods, skills, education, environmental sustainability, and inclusive development—aligning sectoral progress with the country’s broader development goals."
     },
+    "BrochureSection": {
+      "tagline": "ICCI Brochure",
+      "headline": "Everything about ICCI, in one brochure",
+      "text": "Who we are, our seven commitments, key initiatives, the industries we represent, our Code of Ethics, membership categories and how to join. Download it, read it offline and share it with your team.",
+      "buttonLabel": "Download Brochure",
+      "meta": "PDF · 8 pages",
+      "file": "/forms/ICCI_Brochure.pdf"
+    },
     "LeadershipSection": {
       "tagline": "National Office Bearers",
       "headline": "The people leading the Chamber",
@@ -574,6 +582,10 @@
       "intro": "Fill in your details and our team will reach out with next steps.",
       "eligibilityTitle": "Eligibility",
       "eligibilityText": "Any registered business, firm, professional or organisation engaged in construction or allied activities in India is eligible to apply. Applications are reviewed by the Chamber's membership committee.",
+      "downloadTitle": "Membership Application Form",
+      "downloadText": "Prefer to apply on paper? Download the application form, fill in all mandatory fields and send it to the ICCI Secretariat with the required documents.",
+      "downloadLabel": "Download Form (PDF)",
+      "downloadFile": "/forms/ICCI_Membership_Application_Form.pdf",
       "formTitle": "Membership Enquiry",
       "fields": [
         {
