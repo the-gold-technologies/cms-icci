@@ -4,6 +4,7 @@ import sharp from "sharp";
 import fs from "fs/promises";
 import path from "path";
 import { checkAdminSession } from "@/lib/auth-check";
+import { compressPdf } from "@/lib/compressPdf";
 
 cloudinary.config({
   cloud_name: process.env.CLOUDINARY_CLOUD_NAME,
@@ -86,7 +87,7 @@ async function deletePreviousAsset(urlOrPublicId: string) {
 }
 
 /**
- * Compresses raster images using sharp before uploading
+ * Compresses raster images (sharp -> WebP) and PDFs (embedded images re-encoded) before uploading
  */
 async function compressImageBuffer(
   inputBuffer: Buffer,
@@ -97,11 +98,19 @@ async function compressImageBuffer(
   const isIco = mimeType === "image/x-icon" || fileName.toLowerCase().endsWith(".ico");
   const isPdf = mimeType === "application/pdf" || fileName.toLowerCase().endsWith(".pdf");
 
-  if (isSvg || isIco || isPdf) {
+  if (isPdf) {
+    const { buffer, imagesRecompressed } = await compressPdf(inputBuffer);
+    console.info(
+      `[PDF Compression] ${fileName}: ${Math.round(inputBuffer.length / 1024)} KB -> ${Math.round(buffer.length / 1024)} KB (${imagesRecompressed} images re-encoded)`,
+    );
+    return { buffer, format: "pdf", extension: ".pdf" };
+  }
+
+  if (isSvg || isIco) {
     return {
       buffer: inputBuffer,
-      format: isPdf ? "pdf" : isSvg ? "svg" : "ico",
-      extension: isPdf ? ".pdf" : isSvg ? ".svg" : ".ico",
+      format: isSvg ? "svg" : "ico",
+      extension: isSvg ? ".svg" : ".ico",
     };
   }
 

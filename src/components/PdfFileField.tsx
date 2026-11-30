@@ -45,7 +45,11 @@ export function PdfFileField({
       const json = await res.json();
       if (json.success && json.url) {
         onChange(json.url);
-        toast.success("PDF uploaded", { id: toastId });
+        const sizeMsg =
+          json.originalSizeKb && json.sizeKb < json.originalSizeKb
+            ? ` (${json.originalSizeKb} KB → ${json.sizeKb} KB)`
+            : "";
+        toast.success(`PDF compressed & uploaded${sizeMsg}`, { id: toastId });
       } else {
         toast.error(json.error || "Failed to upload PDF", { id: toastId });
       }
