@@ -21,6 +21,9 @@ const nextConfig: NextConfig = {
     serverActions: {
       bodySizeLimit: "15mb",
     },
+    // src/proxy.ts runs on /api/* too; without this, bodies over 10MB are cut off before
+    // /api/upload sees them. Keep in step with nginx `client_max_body_size` (16m).
+    proxyClientMaxBodySize: "16mb",
   },
   async headers() {
     return [
