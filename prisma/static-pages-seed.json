@@ -519,38 +519,35 @@
     },
     "CategoriesSection": {
       "tagline": "Membership Categories",
-      "headline": "Find the category that fits you",
+      "headline": "Four ways to join the Chamber",
       "categories": [
         {
-          "title": "Corporate Members",
-          "text": "Large construction and infrastructure companies shaping the sector."
+          "title": "Patron Member",
+          "fee": "Rs. 10,00,000",
+          "billing": "+ GST · One-time",
+          "text": "The Chamber's highest tier, for organisations that want to champion ICCI's work across the industry."
         },
         {
-          "title": "Construction Businesses",
-          "text": "Contractors, builders and developers of every scale."
+          "title": "Corporate Member",
+          "fee": "Rs. 5,00,000",
+          "billing": "+ GST · One-time",
+          "text": "For established construction, infrastructure and allied companies."
         },
         {
-          "title": "Businesses & Individuals",
-          "text": "Entrepreneurs and professionals associated with construction."
+          "title": "Founder Member",
+          "fee": "Rs. 2,50,000",
+          "billing": "+ GST",
+          "text": "Founder Members help build the Chamber and propose new members to ICCI."
         },
         {
-          "title": "Consulting Engineers",
-          "text": "Design, structural, project management and quality consultants."
-        },
-        {
-          "title": "Manufacturers & Suppliers",
-          "text": "Raw material manufacturers, traders and supply-chain partners."
-        },
-        {
-          "title": "Allied Professionals",
-          "text": "Architects, surveyors, legal, finance and technology experts."
-        },
-        {
-          "title": "Other Stakeholders",
-          "text": "Any eligible organisation contributing to the built environment."
+          "title": "Premium Member",
+          "fee": "Rs. 21,000",
+          "billing": "+ GST · Plus annual subscription of Rs. 21,000",
+          "text": "For businesses, firms and professionals joining the ICCI member network."
         }
       ],
-      "fallbackTitle": "Not sure where you fit?",
+      "footnote": "All fees are plus applicable GST. Patron and Corporate memberships are one-time; Premium membership is plus an annual subscription of Rs. 21,000 for the financial year (April – March).",
+      "fallbackTitle": "Not sure which category fits?",
       "fallbackCtaLabel": "Send an enquiry",
       "fallbackCtaLink": "#join"
     },
@@ -559,20 +556,20 @@
       "headline": "Four steps to membership",
       "steps": [
         {
-          "title": "Send an enquiry",
-          "text": "Fill in the membership enquiry form with your business details."
+          "title": "Get the form",
+          "text": "Download the application form from this page or ask the ICCI Secretariat."
         },
         {
-          "title": "Submit documents",
-          "text": "Our team shares the application form and the list of documents to attach."
+          "title": "Find two proposers",
+          "text": "Your application is proposed by two ICCI Founder Members."
         },
         {
-          "title": "Committee review",
-          "text": "The membership committee reviews your application."
+          "title": "Submit & pay",
+          "text": "Send the form, the nominee's photo and ID, with the membership fee."
         },
         {
-          "title": "Welcome to ICCI",
-          "text": "Once approved and the fee is paid, you join the member network."
+          "title": "Approval",
+          "text": "The Membership Committee reviews and confirms your membership."
         }
       ]
     },

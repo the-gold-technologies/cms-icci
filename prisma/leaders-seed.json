@@ -19,6 +19,24 @@
     "order": 0
   },
   {
+    "slug": "pawan-garg",
+    "name": "Pawan Garg",
+    "role": "National Vice President",
+    "org": "Chairman, Alstone Industries Pvt. Ltd. & Reynobond India",
+    "photo": "https://res.cloudinary.com/dpa93copz/image/upload/v1794909777/icci/leaders/pawan-garg_1794909777445.webp",
+    "photoAlt": "Pawan Garg",
+    "faceX": 0.5,
+    "faceY": 0.3,
+    "bio": [
+      "Pawan Garg is an entrepreneur with over 37 years of experience in the building materials and glass industries.",
+      "He is the Chairman of Alstone Industries Pvt. Ltd. and Reynobond India. His work spans the development and manufacture of building material solutions, including Wood Composite Panels (WPC), silicone sealants, Aluminium Composite Panels (ACP) and High-Pressure Laminates (HPL).",
+      "Under his leadership, both organisations have expanded their manufacturing capabilities in India, with a focus on building materials for applications in contemporary construction.",
+      "Mr Garg’s experience includes promoting the adoption of locally manufactured building solutions and supporting developments in sustainable and fire-safe construction materials."
+    ],
+    "tier": "office-bearer",
+    "order": 1
+  },
+  {
     "slug": "prem-singh-khamesra",
     "name": "Prem Singh Khamesra",
     "role": "National Vice President",
@@ -34,7 +52,7 @@
       "He is associated with the Indian Chamber of Construction Industry (ICCI), the Builders Association of India and BNI. His interests include literature, mentoring and community service."
     ],
     "tier": "office-bearer",
-    "order": 1
+    "order": 2
   },
   {
     "slug": "rajiv-goel",
@@ -53,24 +71,6 @@
       "He is also involved with philanthropic organisations working in the areas of social welfare and community development."
     ],
     "tier": "office-bearer",
-    "order": 2
-  },
-  {
-    "slug": "pawan-garg",
-    "name": "Pawan Garg",
-    "role": "National Vice President",
-    "org": "Chairman, Alstone Industries Pvt. Ltd. & Reynobond India",
-    "photo": "https://res.cloudinary.com/dpa93copz/image/upload/v1794909777/icci/leaders/pawan-garg_1794909777445.webp",
-    "photoAlt": "Pawan Garg",
-    "faceX": 0.5,
-    "faceY": 0.3,
-    "bio": [
-      "Pawan Garg is an entrepreneur with over 37 years of experience in the building materials and glass industries.",
-      "He is the Chairman of Alstone Industries Pvt. Ltd. and Reynobond India. His work spans the development and manufacture of building material solutions, including Wood Composite Panels (WPC), silicone sealants, Aluminium Composite Panels (ACP) and High-Pressure Laminates (HPL).",
-      "Under his leadership, both organisations have expanded their manufacturing capabilities in India, with a focus on building materials for applications in contemporary construction.",
-      "Mr Garg’s experience includes promoting the adoption of locally manufactured building solutions and supporting developments in sustainable and fire-safe construction materials."
-    ],
-    "tier": "office-bearer",
     "order": 3
   },
   {
@@ -78,10 +78,10 @@
     "name": "Sandeep Kumar Jindal",
     "role": "National General Secretary",
     "org": "CMD, Atharva Laboratories Pvt. Ltd.",
-    "photo": "https://res.cloudinary.com/dpa93copz/image/upload/v1794909779/icci/leaders/sandeep-kumar-jindal_1794909778472.webp",
+    "photo": "https://res.cloudinary.com/dpa93copz/image/upload/v1796100799/icci/leaders/sandeep-kumar-jindal_1796100798881.webp",
     "photoAlt": "Sandeep Kumar Jindal",
-    "faceX": 0.43,
-    "faceY": 0.42,
+    "faceX": 0.48,
+    "faceY": 0.38,
     "bio": [
       "Sandeep Kumar Jindal is a technocrat and industry professional with over 36 years of experience in construction, real estate, testing and building materials.",
       "An engineer by qualification, he holds an MBA in Real Estate, for which he received a University Gold Medal, and an Executive MBA from XLRI. He has also undertaken specialised training in glass façade technology in Finland.",
@@ -129,17 +129,39 @@
     "order": 6
   },
   {
-    "slug": "madan-lal",
-    "name": "Madan Lal",
+    "slug": "amit-pasricha",
+    "name": "Amit Pasricha",
     "role": "National Executive Committee",
-    "org": "",
-    "photo": "",
-    "photoAlt": "",
+    "org": "Director, Winner Constructions Pvt. Ltd.",
+    "photo": "https://res.cloudinary.com/dpa93copz/image/upload/v1796100796/icci/leaders/amit-pasricha_1796100795890.webp",
+    "photoAlt": "Amit Pasricha",
     "faceX": 0.5,
     "faceY": 0.4,
-    "bio": [],
+    "bio": [
+      "Amit Pasricha is the Director of Winner Constructions Pvt. Ltd. He has over 30 years of experience managing the construction of high-value housing and commercial projects and national highways.",
+      "He holds a first-class degree in Mechanical Engineering from R.V. College of Engineering, Bangalore, and a Post Graduate Diploma in Construction Management from the Delhi Productivity Council Institute of Construction Management, Delhi.",
+      "He also holds an LL.B. from Chaudhary Charan Singh University, Meerut, and an LL.M."
+    ],
     "tier": "executive",
     "order": 0
+  },
+  {
+    "slug": "atul-kapur",
+    "name": "Atul Kapur",
+    "role": "National Executive Committee",
+    "org": "Founder & MD, SKOAA Overseas",
+    "photo": "https://res.cloudinary.com/dpa93copz/image/upload/v1794909783/icci/leaders/atul-kapur_1794909782701.webp",
+    "photoAlt": "Atul Kapur",
+    "faceX": 0.5,
+    "faceY": 0.34,
+    "bio": [
+      "Atul Kapur is an alumnus of the Indian Institute of Management (Calcutta) and a graduate of Delhi University. He has over 30 years of experience in the building material industry, having worked with industry leaders such as Saint-Gobain Glass India, Everest Industries, Hyderabad Industries Ltd. and the US multinational HNI. He delivered exceptional growth and was instrumental in driving sales and introducing clutter-breaking marketing strategies at every company he worked for.",
+      "In 2014, he went into business for himself and helped create demand for the now popular Ultra Clear Glass in the architectural glass segment. His company, FAVV Glass, went on to become one of the biggest importers and distributors of Ultra Clear Glass in India.",
+      "After extensive study and research, and visits to numerous countries and suppliers, he saw an opportunity in the architectural glass hardware segment. In 2019 he introduced his own glass hardware brand, SKOAA, to offer a wide range of innovative and sustainable solutions with world-class quality and endurance at competitive prices.",
+      "Within just three years under his leadership, SKOAA reached every part of India, with pan-India operations through distributors and solution partners. SKOAA today offers one of the most comprehensive ranges of architectural glass hardware, with many new products on the way."
+    ],
+    "tier": "executive",
+    "order": 1
   },
   {
     "slug": "charanjit-singh",
@@ -155,72 +177,7 @@
       "Its solutions secure energy assets and infrastructure across utility-scale solar, wind and industrial projects, and are trusted by Avaada Energy, Tata Steel, the Indian Air Force, DMRC and IOCL."
     ],
     "tier": "executive",
-    "order": 1
-  },
-  {
-    "slug": "atul-kapur",
-    "name": "Atul Kapur",
-    "role": "National Executive Committee",
-    "org": "",
-    "photo": "https://res.cloudinary.com/dpa93copz/image/upload/v1794909783/icci/leaders/atul-kapur_1794909782701.webp",
-    "photoAlt": "Atul Kapur",
-    "faceX": 0.5,
-    "faceY": 0.34,
-    "bio": [],
-    "tier": "executive",
     "order": 2
-  },
-  {
-    "slug": "praveen-mittal",
-    "name": "Praveen Mittal",
-    "role": "National Executive Committee",
-    "org": "",
-    "photo": "",
-    "photoAlt": "",
-    "faceX": 0.5,
-    "faceY": 0.4,
-    "bio": [],
-    "tier": "executive",
-    "order": 3
-  },
-  {
-    "slug": "sumer-singh",
-    "name": "Sumer Singh",
-    "role": "National Executive Committee",
-    "org": "CMD, Aastha Contracts India Pvt. Ltd.",
-    "photo": "https://res.cloudinary.com/dpa93copz/image/upload/v1794909784/icci/leaders/sumer-singh_1794909783829.webp",
-    "photoAlt": "Sumer Singh",
-    "faceX": 0.49,
-    "faceY": 0.29,
-    "bio": [],
-    "tier": "executive",
-    "order": 4
-  },
-  {
-    "slug": "amit-pasricha",
-    "name": "Amit Pasricha",
-    "role": "National Executive Committee",
-    "org": "",
-    "photo": "",
-    "photoAlt": "",
-    "faceX": 0.5,
-    "faceY": 0.4,
-    "bio": [],
-    "tier": "executive",
-    "order": 5
-  },
-  {
-    "slug": "suneel-wattal",
-    "name": "Suneel Wattal",
-    "role": "National Executive Committee",
-    "org": "Freelance Consultant – PMC, IT & Strategy",
-    "photo": "https://res.cloudinary.com/dpa93copz/image/upload/v1794909785/icci/leaders/suneel-wattal_1794909784739.webp",
-    "photoAlt": "Suneel Wattal",
-    "faceX": 0.59,
-    "faceY": 0.27,
-    "bio": [],
-    "tier": "executive",
-    "order": 6
   },
   {
     "slug": "dheeraj-sahni",
@@ -235,17 +192,79 @@
       "Established in 1961: epoxy and PU flooring, micro, terrazzo and wooden flooring, self-levelling floors, paints and chemicals trading, waterproofing and painting services."
     ],
     "tier": "executive",
-    "order": 7
+    "order": 3
+  },
+  {
+    "slug": "madan-lal",
+    "name": "Madan Lal",
+    "role": "National Executive Committee",
+    "org": "",
+    "photo": "https://res.cloudinary.com/dpa93copz/image/upload/v1796100796/icci/leaders/madan-lal_1796100796523.webp",
+    "photoAlt": "Madan Lal",
+    "faceX": 0.5,
+    "faceY": 0.4,
+    "bio": [
+      "Mr Madan Lal has been instrumental in completing many prestigious projects, ranging from state-of-the-art townships, airports and high-rise buildings to metro rail projects.",
+      "Over the last 35 years, he has successfully delivered projects across India with good quality and stringent safety procedures."
+    ],
+    "tier": "executive",
+    "order": 4
   },
   {
     "slug": "manoj-kumar",
     "name": "Manoj Kumar",
     "role": "National Executive Committee",
-    "org": "",
-    "photo": "",
-    "photoAlt": "",
+    "org": "Director, Sunehari Bagh Builders Pvt. Ltd.",
+    "photo": "https://res.cloudinary.com/dpa93copz/image/upload/v1796100797/icci/leaders/manoj-kumar_1796100797374.webp",
+    "photoAlt": "Manoj Kumar",
+    "faceX": 0.52,
+    "faceY": 0.2,
+    "bio": [
+      "Manoj Kumar is a Director of Sunehari Bagh Builders Pvt. Ltd., a Delhi-based construction company incorporated in 1998.",
+      "The company is enlisted with the Central Public Works Department (CPWD) as a Class I(A) contractor in the Buildings & Roads category and is ISO 9001 certified. It operates across Delhi, Uttar Pradesh, Uttarakhand, Himachal Pradesh, Jammu & Kashmir, Ladakh, Haryana, Rajasthan, Tamil Nadu, Assam and Chhattisgarh.",
+      "Its completed projects include permanent infrastructure for the 5th Battalion Headquarters of the SSB at Champawat; the Central Air Traffic Flow Management (CATFM) building and offices at Vasant Kunj, New Delhi; an all-weather swimming pool for IGNFA, Dehradun; renovation of the East Delhi campus of Delhi Technological University; additional classrooms for Delhi government schools; the viewers’ gallery at the Hussainiwala border retreat point; and the upgrade of Sarvodaya Bal Vidyalaya, Rouse Avenue, New Delhi."
+    ],
+    "tier": "executive",
+    "order": 5
+  },
+  {
+    "slug": "parveen-mittal",
+    "name": "Parveen Mittal",
+    "role": "National Executive Committee",
+    "org": "Proprietor, Krishna Builder",
+    "photo": "https://res.cloudinary.com/dpa93copz/image/upload/v1796100798/icci/leaders/parveen-mittal_1796100798021.webp",
+    "photoAlt": "Parveen Mittal",
     "faceX": 0.5,
     "faceY": 0.4,
+    "bio": [
+      "Parveen Mittal is the Proprietor of Krishna Builder, an established construction firm with a legacy dating back to 1996.",
+      "The firm is associated with the execution of government, institutional, commercial and residential projects, including civil infrastructure and EPC works, with a focus on quality, engineering excellence and timely project delivery."
+    ],
+    "tier": "executive",
+    "order": 6
+  },
+  {
+    "slug": "sumer-singh",
+    "name": "Sumer Singh",
+    "role": "National Executive Committee",
+    "org": "CMD, Aastha Contracts India Pvt. Ltd.",
+    "photo": "https://res.cloudinary.com/dpa93copz/image/upload/v1794909784/icci/leaders/sumer-singh_1794909783829.webp",
+    "photoAlt": "Sumer Singh",
+    "faceX": 0.49,
+    "faceY": 0.29,
+    "bio": [],
+    "tier": "executive",
+    "order": 7
+  },
+  {
+    "slug": "suneel-wattal",
+    "name": "Suneel Wattal",
+    "role": "National Executive Committee",
+    "org": "Freelance Consultant – PMC, IT & Strategy",
+    "photo": "https://res.cloudinary.com/dpa93copz/image/upload/v1794909785/icci/leaders/suneel-wattal_1794909784739.webp",
+    "photoAlt": "Suneel Wattal",
+    "faceX": 0.59,
+    "faceY": 0.27,
     "bio": [],
     "tier": "executive",
     "order": 8

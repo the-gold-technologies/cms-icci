@@ -83,7 +83,7 @@ const PAGES = [
             name: "Indian Chamber of Construction Industry",
             alternateName: "ICCI",
             url: "https://icci.co.in/",
-            logo: "https://res.cloudinary.com/dpa93copz/image/upload/v1794909790/icci/brand/icci-logo_1794909790717.webp",
+            logo: "https://res.cloudinary.com/dpa93copz/image/upload/v1796100794/icci/brand/icci-logo_1796100792659.webp",
             description:
               "The Indian Chamber of Construction Industry (ICCI) unites contractors, builders, consultants, suppliers and allied professionals to collaborate, innovate and build a better India.",
             address: {
@@ -147,7 +147,7 @@ const PAGES = [
           name: "Indian Chamber of Construction Industry",
           alternateName: "ICCI",
           url: "https://icci.co.in/",
-          logo: "https://res.cloudinary.com/dpa93copz/image/upload/v1794909790/icci/brand/icci-logo_1794909790717.webp",
+          logo: "https://res.cloudinary.com/dpa93copz/image/upload/v1796100794/icci/brand/icci-logo_1796100792659.webp",
           description:
             "The Indian Chamber of Construction Industry is a not-for-profit organisation representing, promoting and protecting the interests of India's construction and allied industries.",
           foundingLocation: {

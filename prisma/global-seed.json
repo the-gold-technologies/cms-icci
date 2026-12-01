@@ -2,9 +2,9 @@
   "config": {
     "siteTitle": "ICCI – Indian Chamber of Construction Industry",
     "siteDescription": "The Indian Chamber of Construction Industry (ICCI) unites contractors, builders, consultants, suppliers and allied professionals to collaborate, innovate and build a better India.",
-    "logo": "https://res.cloudinary.com/dpa93copz/image/upload/v1794909790/icci/brand/icci-logo_1794909790717.webp",
-    "logoMark": "https://res.cloudinary.com/dpa93copz/image/upload/v1794909792/icci/brand/icci-mark_1794909791569.webp",
-    "logoMarkWhite": "https://res.cloudinary.com/dpa93copz/image/upload/v1794909793/icci/brand/icci-mark-white_1794909792688.webp",
+    "logo": "https://res.cloudinary.com/dpa93copz/image/upload/v1796100794/icci/brand/icci-logo_1796100792659.webp",
+    "logoMark": "https://res.cloudinary.com/dpa93copz/image/upload/v1796100794/icci/brand/icci-mark_1796100794586.webp",
+    "logoMarkWhite": "https://res.cloudinary.com/dpa93copz/image/upload/v1796100795/icci/brand/icci-mark-white_1796100795195.webp",
     "favicon": "https://res.cloudinary.com/dpa93copz/image/upload/v1794909794/icci/brand/apple-icon_1794909793672.webp",
     "ogImage": "",
     "address": "ICCI Secretariat, 3rd Floor, PHD House, 4/2 August Kranti Marg, Siri Institutional Area, Hauz Khas, New Delhi 110016",
@@ -49,7 +49,7 @@
     },
     "robotsTxt": "User-agent: *\nAllow: /\nDisallow: /api/\n\nSitemap: https://icci.co.in/sitemap.xml",
     "sitemapEnabled": true,
-    "schema": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"Organization\",\n  \"@id\": \"https://icci.co.in/#organization\",\n  \"name\": \"Indian Chamber of Construction Industry\",\n  \"alternateName\": \"ICCI\",\n  \"url\": \"https://icci.co.in/\",\n  \"logo\": \"https://res.cloudinary.com/dpa93copz/image/upload/v1794909790/icci/brand/icci-logo_1794909790717.webp\",\n  \"description\": \"The Indian Chamber of Construction Industry (ICCI) unites contractors, builders, consultants, suppliers and allied professionals to collaborate, innovate and build a better India.\",\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"streetAddress\": \"ICCI Secretariat, 3rd Floor, PHD House, 4/2 August Kranti Marg, Siri Institutional Area, Hauz Khas\",\n    \"addressLocality\": \"New Delhi\",\n    \"postalCode\": \"110016\",\n    \"addressCountry\": \"IN\"\n  },\n  \"telephone\": \"+91 93157 00465\",\n  \"email\": \"contact@icci.co.in\",\n  \"sameAs\": [\n    \"https://www.facebook.com/profile.php?id=61595681472168\",\n    \"https://www.instagram.com/icci.official.2026/\",\n    \"https://www.linkedin.com/company/indian-chamber-of-construction-industry/\",\n    \"https://x.com/icci_official\"\n  ]\n}"
+    "schema": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"Organization\",\n  \"@id\": \"https://icci.co.in/#organization\",\n  \"name\": \"Indian Chamber of Construction Industry\",\n  \"alternateName\": \"ICCI\",\n  \"url\": \"https://icci.co.in/\",\n  \"logo\": \"https://res.cloudinary.com/dpa93copz/image/upload/v1796100794/icci/brand/icci-logo_1796100792659.webp\",\n  \"description\": \"The Indian Chamber of Construction Industry (ICCI) unites contractors, builders, consultants, suppliers and allied professionals to collaborate, innovate and build a better India.\",\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"streetAddress\": \"ICCI Secretariat, 3rd Floor, PHD House, 4/2 August Kranti Marg, Siri Institutional Area, Hauz Khas\",\n    \"addressLocality\": \"New Delhi\",\n    \"postalCode\": \"110016\",\n    \"addressCountry\": \"IN\"\n  },\n  \"telephone\": \"+91 93157 00465\",\n  \"email\": \"contact@icci.co.in\",\n  \"sameAs\": [\n    \"https://www.facebook.com/profile.php?id=61595681472168\",\n    \"https://www.instagram.com/icci.official.2026/\",\n    \"https://www.linkedin.com/company/indian-chamber-of-construction-industry/\",\n    \"https://x.com/icci_official\"\n  ]\n}"
   },
   "navLinks": [
     {
