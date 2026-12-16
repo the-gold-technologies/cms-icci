@@ -132,7 +132,7 @@ export function NewsForm({ initialData, isEdit = false }: NewsFormProps) {
           label="Date"
           value={date}
           onChange={(e) => setDate(e.target.value)}
-          helperText="Month and year only, e.g. 'November 2026'. Any day number is hidden on the website; the newest month is shown first."
+          helperText="Month and year only, e.g. 'November 2026'. Any day number is hidden on the website."
           placeholder="e.g. November 2026"
         />
       </div>

@@ -3,14 +3,11 @@ import { prisma } from "@/lib/prisma";
 import { checkAdminSession } from "@/lib/auth-check";
 import { revalidateWebsite, WebsiteTag } from "@/lib/revalidateWebsite";
 import { paragraphs, slugify, text } from "@/lib/collection-input";
-import { sortNewsNewestFirst } from "@/lib/news-sort";
-
 export const dynamic = "force-dynamic";
 
 export async function GET() {
   try {
-    // Latest news first (same order as the website)
-    const news = sortNewsNewestFirst(await prisma.newsItem.findMany());
+    const news = await prisma.newsItem.findMany({ orderBy: { order: "asc" } });
     return NextResponse.json({ success: true, data: news });
   } catch (error) {
     console.error("News fetch error:", error);
