@@ -126,7 +126,7 @@ export function NewsForm({ initialData, isEdit = false }: NewsFormProps) {
           label="Date"
           value={date}
           onChange={(e) => setDate(e.target.value)}
-          helperText="Shown as written, e.g. 'October 2026' (the list shows the first 3 letters of the month)."
+          helperText="Month and year only, e.g. 'November 2026'. Any day number is hidden on the website; the newest month is shown first."
           placeholder="e.g. November 2026"
         />
       </div>
