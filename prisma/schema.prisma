@@ -82,6 +82,7 @@ model NewsItem {
   imgAlt          String?
   excerpt         String
   body            Json     @default("[]") // string[] paragraphs
+  link            String?  // optional external link, e.g. the LinkedIn post
   metaTitle       String?
   metaDescription String?
   order           Int      @default(0)

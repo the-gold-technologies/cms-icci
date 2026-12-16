@@ -3,12 +3,14 @@ import { prisma } from "@/lib/prisma";
 import { checkAdminSession } from "@/lib/auth-check";
 import { revalidateWebsite, WebsiteTag } from "@/lib/revalidateWebsite";
 import { paragraphs, slugify, text } from "@/lib/collection-input";
+import { sortNewsNewestFirst } from "@/lib/news-sort";
 
 export const dynamic = "force-dynamic";
 
 export async function GET() {
   try {
-    const news = await prisma.newsItem.findMany({ orderBy: { order: "asc" } });
+    // Latest news first (same order as the website)
+    const news = sortNewsNewestFirst(await prisma.newsItem.findMany());
     return NextResponse.json({ success: true, data: news });
   } catch (error) {
     console.error("News fetch error:", error);
@@ -53,6 +55,7 @@ export async function POST(req: Request) {
         img,
         imgAlt: text(body.imgAlt),
         body: paragraphs(body.body),
+        link: text(body.link) || null,
         metaTitle: body.metaTitle !== undefined ? text(body.metaTitle) || null : null,
         metaDescription:
           body.metaDescription !== undefined ? text(body.metaDescription) || null : null,

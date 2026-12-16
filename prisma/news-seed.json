@@ -58,5 +58,38 @@
       "For questions about this update, members can contact the ICCI secretariat through the Contact page."
     ],
     "order": 3
+  },
+  {
+    "slug": "welcome-aboard-dmrc-corporate-member",
+    "title": "Welcome Aboard, DMRC: Delhi Metro Joins ICCI as Corporate Member",
+    "category": "Chamber News",
+    "date": "December 2026",
+    "imgAlt": "Welcome Aboard: Delhi Metro Rail Corporation Limited (DMRC) becomes a Corporate Member of the Indian Chamber of Construction Industry",
+    "excerpt": "We are delighted to welcome Delhi Metro Rail Corporation Limited (DMRC) to the Indian Chamber of Construction Industry (ICCI) family as our Corporate Member.",
+    "body": [
+      "DMRC has redefined how India builds and moves, a true benchmark of engineering excellence and timely delivery. Having them with us is a proud moment for ICCI.",
+      "Thank you, Delhi Metro Rail Corporation (DMRC), for your trust. Together, let's build stronger connections for a more connected Bharat.",
+      "Collaborate • Innovate • Transform"
+    ],
+    "link": "https://www.linkedin.com/posts/icci-dmrc-delhimetro-share-7538196438623719424-3qIj/",
+    "img": "https://res.cloudinary.com/dpa93copz/image/upload/v1797433497/icci/news/dmrc-corporate-member_1797433496143.webp",
+    "order": 4
+  },
+  {
+    "slug": "icci-delegation-meets-director-general-cpwd",
+    "title": "ICCI Delegation Meets Director General, CPWD",
+    "category": "Chamber News",
+    "date": "December 2026",
+    "imgAlt": "ICCI delegation congratulating Sh. Rajesh Banga, Director General, CPWD, at CPWD Headquarters, New Delhi",
+    "excerpt": "A delegation of the Indian Chamber of Construction Industry (ICCI), led by Sh. Ved Khurana, National President, met Sh. Rajesh Banga, newly appointed Director General, CPWD, at CPWD Headquarters, New Delhi, to extend congratulations and discuss opportunities for institutional collaboration.",
+    "body": [
+      "The discussion focused on policy dialogue, construction technologies, sustainable practices, project execution standards, capacity building, and greater participation of Indian contractors and MSMEs.",
+      "The meeting reaffirmed a shared commitment to strengthening partnerships and advancing India's construction and infrastructure sector.",
+      "Building stronger partnerships for a stronger infrastructure future.",
+      "ICCI Delegation & Participating Members: Sh. Rajesh Banga (Director General, CPWD), Sh. Ved Khurana (National President), Sh. Prem Khamesra (National Vice President), Sh. Sandeep Kumar Jindal (National General Secretary), Sh. Umesh Tanwar (National Treasurer), Sh. Ram Avatar - CMD, Swadeshi Civil Infrastructure Pvt. Ltd., Sh. Naveet Mehta - Director, Girdhari Lal Constructions Pvt. Ltd. (GLCPL), Sh. Amit Kumar Sharma (Senior Director)"
+    ],
+    "link": "https://www.linkedin.com/posts/icci-cpwd-constructionindustry-ugcPost-7538484235700129793-Xz1w/",
+    "img": "https://res.cloudinary.com/dpa93copz/image/upload/v1797433498/icci/news/icci-meets-dg-cpwd_1797433498239.webp",
+    "order": 5
   }
 ]

@@ -6,8 +6,6 @@ import { PageHeader } from "@/components/PageHeader";
 import { DeleteConfirmModal } from "@/components/DeleteConfirmModal";
 import { CategoryManager } from "@/components/CategoryManager";
 import {
-  ArrowDown,
-  ArrowUp,
   Calendar,
   Edit2,
   ExternalLink,
@@ -31,7 +29,7 @@ interface Article {
 const WEBSITE = (process.env.NEXT_PUBLIC_WEBSITE_URL || "").replace(/\/$/, "");
 
 export default function NewsPage() {
-  const { items, loading, deleteId, setDeleteId, deleting, confirmDelete, move } =
+  const { items, loading, deleteId, setDeleteId, deleting, confirmDelete } =
     useCollection<Article>("/api/news", "article");
   const [category, setCategory] = useState("All");
   const shown = category === "All" ? items : items.filter((n) => n.category === category);
@@ -40,7 +38,7 @@ export default function NewsPage() {
     <div className="flex flex-col gap-6 max-w-7xl mx-auto">
       <PageHeader
         title="News & Articles"
-        description="Articles shown on /news and /news/[slug]. The first four (by order) appear on the home page; the first is featured."
+        description="Articles shown on /news and /news/[slug], latest first (by month, then most recently added). The latest four appear on the home page; the newest is featured."
         badge={`${items.length} articles`}
         actions={
           <Link
@@ -74,7 +72,7 @@ export default function NewsPage() {
         </div>
       ) : (
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-          {shown.map((item, idx) => {
+          {shown.map((item) => {
             const homeRank = items.findIndex((n) => n.id === item.id);
             return (
               <div
@@ -123,24 +121,6 @@ export default function NewsPage() {
                     {homeRank === 0 ? "Home featured" : homeRank < 4 ? "On home page" : "News page"}
                   </span>
                   <div className="flex items-center gap-1">
-                    <button
-                      type="button"
-                      disabled={idx === 0}
-                      onClick={() => move(shown, idx, -1)}
-                      className="p-2 text-gray-500 hover:text-gray-900 hover:bg-white rounded-lg transition-colors cursor-pointer disabled:opacity-30"
-                      title="Move up"
-                    >
-                      <ArrowUp className="w-4 h-4" />
-                    </button>
-                    <button
-                      type="button"
-                      disabled={idx === shown.length - 1}
-                      onClick={() => move(shown, idx, 1)}
-                      className="p-2 text-gray-500 hover:text-gray-900 hover:bg-white rounded-lg transition-colors cursor-pointer disabled:opacity-30"
-                      title="Move down"
-                    >
-                      <ArrowDown className="w-4 h-4" />
-                    </button>
                     <Link
                       href={`/news/edit/${item.id}`}
                       className="p-2 text-gray-500 hover:text-[#d4561b] hover:bg-white rounded-lg transition-colors"

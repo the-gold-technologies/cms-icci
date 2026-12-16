@@ -32,6 +32,7 @@ export function NewsForm({ initialData, isEdit = false }: NewsFormProps) {
   );
   const [img, setImg] = useState<string>(initialData?.img ?? "");
   const [imgAlt, setImgAlt] = useState<string>(initialData?.imgAlt ?? "");
+  const [link, setLink] = useState<string>(initialData?.link ?? "");
   const [metaTitle, setMetaTitle] = useState<string>(initialData?.metaTitle ?? "");
   const [metaDescription, setMetaDescription] = useState<string>(
     initialData?.metaDescription ?? "",
@@ -52,6 +53,10 @@ export function NewsForm({ initialData, isEdit = false }: NewsFormProps) {
       toast.error("Please fill in Title, Category, Date, Excerpt and Photo.");
       return;
     }
+    if (link && !/^https?:\/\/\S+$/i.test(link.trim())) {
+      toast.error("News Link must be a full web address starting with https://");
+      return;
+    }
 
     setLoading(true);
     setSaved(false);
@@ -68,6 +73,7 @@ export function NewsForm({ initialData, isEdit = false }: NewsFormProps) {
           body,
           img,
           imgAlt,
+          link: link.trim(),
           metaTitle,
           metaDescription,
         }),
@@ -152,6 +158,13 @@ export function NewsForm({ initialData, isEdit = false }: NewsFormProps) {
         value={imgAlt}
         onChange={(e) => setImgAlt(e.target.value)}
         placeholder="e.g. Leave empty when the photo is decorative"
+      />
+      <InputField
+        label="News Link"
+        value={link}
+        onChange={(e) => setLink(e.target.value)}
+        placeholder="e.g. https://www.linkedin.com/posts/..."
+        helperText="Optional. Link to the original post or coverage (LinkedIn, newspaper, etc.). Shown as a 'View original post' button on the article."
       />
       <div className="border-t border-gray-100 pt-4 space-y-4">
         <h3 className="text-xs font-semibold text-gray-500 uppercase tracking-wide">
